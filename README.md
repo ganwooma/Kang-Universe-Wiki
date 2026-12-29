@@ -2,7 +2,7 @@
 
  # Kang Universe Wiki
   <img src="./Kang.png" width="200" height="200">
-  <br><br>
+  <br>
   이 문서는 누구나 수정할 수 있습니다.
 </div>
 
